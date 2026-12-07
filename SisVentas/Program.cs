@@ -15,19 +15,19 @@ namespace SisVentas
             {
                 using (MySqlConnection SqlCon = Conexion.getInstancia().CrearConexion())
                 {
-                    SqlCon.Open();
-                    MessageBox.Show("Conexión exitosa a MySQL");
+                    //SqlCon.Open();
+                    //MessageBox.Show("Conexión exitosa a MySQL");
                 }
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Error de conexión: " + ex.Message);
-                return;
+                //MessageBox.Show("Error de conexión: " + ex.Message);
+                //return;
             }
 
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new Form1());
+            Application.Run(new Presentacion.Frm_Principal());
         }
     }
 }
