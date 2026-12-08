@@ -36,20 +36,13 @@
             this.Pnl_contenido = new System.Windows.Forms.Panel();
             this.btnEmpresa = new System.Windows.Forms.Button();
             this.imageList1 = new System.Windows.Forms.ImageList(this.components);
-            this.button1 = new System.Windows.Forms.Button();
-            this.button2 = new System.Windows.Forms.Button();
-            this.button3 = new System.Windows.Forms.Button();
-            this.button4 = new System.Windows.Forms.Button();
-            this.button5 = new System.Windows.Forms.Button();
-            this.button6 = new System.Windows.Forms.Button();
-            this.button7 = new System.Windows.Forms.Button();
-            this.button8 = new System.Windows.Forms.Button();
-            this.button9 = new System.Windows.Forms.Button();
-            this.button10 = new System.Windows.Forms.Button();
-            this.button11 = new System.Windows.Forms.Button();
-            this.button12 = new System.Windows.Forms.Button();
-            this.button13 = new System.Windows.Forms.Button();
-            this.button14 = new System.Windows.Forms.Button();
+            this.btn_Productos = new System.Windows.Forms.Button();
+            this.btn_Familias = new System.Windows.Forms.Button();
+            this.btn_Proveedores = new System.Windows.Forms.Button();
+            this.btn_Clientes = new System.Windows.Forms.Button();
+            this.btn_Reportes = new System.Windows.Forms.Button();
+            this.btn_Ventas = new System.Windows.Forms.Button();
+            this.btn_Compras = new System.Windows.Forms.Button();
             this.Pnl_contenido.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -83,20 +76,13 @@
             // Pnl_contenido
             // 
             this.Pnl_contenido.BackColor = System.Drawing.Color.White;
-            this.Pnl_contenido.Controls.Add(this.button10);
-            this.Pnl_contenido.Controls.Add(this.button11);
-            this.Pnl_contenido.Controls.Add(this.button12);
-            this.Pnl_contenido.Controls.Add(this.button13);
-            this.Pnl_contenido.Controls.Add(this.button14);
-            this.Pnl_contenido.Controls.Add(this.button5);
-            this.Pnl_contenido.Controls.Add(this.button6);
-            this.Pnl_contenido.Controls.Add(this.button7);
-            this.Pnl_contenido.Controls.Add(this.button8);
-            this.Pnl_contenido.Controls.Add(this.button9);
-            this.Pnl_contenido.Controls.Add(this.button4);
-            this.Pnl_contenido.Controls.Add(this.button3);
-            this.Pnl_contenido.Controls.Add(this.button2);
-            this.Pnl_contenido.Controls.Add(this.button1);
+            this.Pnl_contenido.Controls.Add(this.btn_Reportes);
+            this.Pnl_contenido.Controls.Add(this.btn_Ventas);
+            this.Pnl_contenido.Controls.Add(this.btn_Compras);
+            this.Pnl_contenido.Controls.Add(this.btn_Clientes);
+            this.Pnl_contenido.Controls.Add(this.btn_Proveedores);
+            this.Pnl_contenido.Controls.Add(this.btn_Familias);
+            this.Pnl_contenido.Controls.Add(this.btn_Productos);
             this.Pnl_contenido.Controls.Add(this.btnEmpresa);
             this.Pnl_contenido.Dock = System.Windows.Forms.DockStyle.Fill;
             this.Pnl_contenido.Location = new System.Drawing.Point(0, 95);
@@ -109,7 +95,7 @@
             this.btnEmpresa.Font = new System.Drawing.Font("Gill Sans Ultra Bold", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnEmpresa.ImageKey = "empresa1.png";
             this.btnEmpresa.ImageList = this.imageList1;
-            this.btnEmpresa.Location = new System.Drawing.Point(140, 29);
+            this.btnEmpresa.Location = new System.Drawing.Point(155, 54);
             this.btnEmpresa.Name = "btnEmpresa";
             this.btnEmpresa.Size = new System.Drawing.Size(110, 100);
             this.btnEmpresa.TabIndex = 0;
@@ -123,202 +109,111 @@
             this.imageList1.ImageStream = ((System.Windows.Forms.ImageListStreamer)(resources.GetObject("imageList1.ImageStream")));
             this.imageList1.TransparentColor = System.Drawing.Color.Transparent;
             this.imageList1.Images.SetKeyName(0, "empresa1.png");
+            this.imageList1.Images.SetKeyName(1, "producto.png");
+            this.imageList1.Images.SetKeyName(2, "carpetas.png");
+            this.imageList1.Images.SetKeyName(3, "proveedor.png");
+            this.imageList1.Images.SetKeyName(4, "carretilla.png");
+            this.imageList1.Images.SetKeyName(5, "punto-de-venta.png");
+            this.imageList1.Images.SetKeyName(6, "cliente.png");
+            this.imageList1.Images.SetKeyName(7, "reporte.png");
             // 
-            // button1
+            // btn_Productos
             // 
-            this.button1.Font = new System.Drawing.Font("Gill Sans Ultra Bold", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button1.ImageKey = "empresa1.png";
-            this.button1.ImageList = this.imageList1;
-            this.button1.Location = new System.Drawing.Point(275, 29);
-            this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(110, 100);
-            this.button1.TabIndex = 1;
-            this.button1.Text = "Empresa";
-            this.button1.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
-            this.button1.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
-            this.button1.UseVisualStyleBackColor = true;
+            this.btn_Productos.Font = new System.Drawing.Font("Gill Sans Ultra Bold", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btn_Productos.ImageKey = "producto.png";
+            this.btn_Productos.ImageList = this.imageList1;
+            this.btn_Productos.Location = new System.Drawing.Point(334, 54);
+            this.btn_Productos.Name = "btn_Productos";
+            this.btn_Productos.Size = new System.Drawing.Size(110, 100);
+            this.btn_Productos.TabIndex = 1;
+            this.btn_Productos.Text = "Productos";
+            this.btn_Productos.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
+            this.btn_Productos.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
+            this.btn_Productos.UseVisualStyleBackColor = true;
             // 
-            // button2
+            // btn_Familias
             // 
-            this.button2.Font = new System.Drawing.Font("Gill Sans Ultra Bold", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button2.ImageKey = "empresa1.png";
-            this.button2.ImageList = this.imageList1;
-            this.button2.Location = new System.Drawing.Point(408, 29);
-            this.button2.Name = "button2";
-            this.button2.Size = new System.Drawing.Size(110, 100);
-            this.button2.TabIndex = 2;
-            this.button2.Text = "Empresa";
-            this.button2.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
-            this.button2.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
-            this.button2.UseVisualStyleBackColor = true;
+            this.btn_Familias.Font = new System.Drawing.Font("Gill Sans Ultra Bold", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btn_Familias.ImageKey = "carpetas.png";
+            this.btn_Familias.ImageList = this.imageList1;
+            this.btn_Familias.Location = new System.Drawing.Point(501, 54);
+            this.btn_Familias.Name = "btn_Familias";
+            this.btn_Familias.Size = new System.Drawing.Size(110, 100);
+            this.btn_Familias.TabIndex = 2;
+            this.btn_Familias.Text = "Familias Productos";
+            this.btn_Familias.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
+            this.btn_Familias.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
+            this.btn_Familias.UseVisualStyleBackColor = true;
             // 
-            // button3
+            // btn_Proveedores
             // 
-            this.button3.Font = new System.Drawing.Font("Gill Sans Ultra Bold", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button3.ImageKey = "empresa1.png";
-            this.button3.ImageList = this.imageList1;
-            this.button3.Location = new System.Drawing.Point(544, 29);
-            this.button3.Name = "button3";
-            this.button3.Size = new System.Drawing.Size(110, 100);
-            this.button3.TabIndex = 3;
-            this.button3.Text = "Empresa";
-            this.button3.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
-            this.button3.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
-            this.button3.UseVisualStyleBackColor = true;
+            this.btn_Proveedores.Font = new System.Drawing.Font("Gill Sans Ultra Bold", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btn_Proveedores.ImageKey = "proveedor.png";
+            this.btn_Proveedores.ImageList = this.imageList1;
+            this.btn_Proveedores.Location = new System.Drawing.Point(680, 54);
+            this.btn_Proveedores.Name = "btn_Proveedores";
+            this.btn_Proveedores.Size = new System.Drawing.Size(110, 100);
+            this.btn_Proveedores.TabIndex = 3;
+            this.btn_Proveedores.Text = "Proveedores";
+            this.btn_Proveedores.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
+            this.btn_Proveedores.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
+            this.btn_Proveedores.UseVisualStyleBackColor = true;
             // 
-            // button4
+            // btn_Clientes
             // 
-            this.button4.Font = new System.Drawing.Font("Gill Sans Ultra Bold", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button4.ImageKey = "empresa1.png";
-            this.button4.ImageList = this.imageList1;
-            this.button4.Location = new System.Drawing.Point(677, 29);
-            this.button4.Name = "button4";
-            this.button4.Size = new System.Drawing.Size(110, 100);
-            this.button4.TabIndex = 4;
-            this.button4.Text = "Empresa";
-            this.button4.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
-            this.button4.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
-            this.button4.UseVisualStyleBackColor = true;
+            this.btn_Clientes.Font = new System.Drawing.Font("Gill Sans Ultra Bold", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btn_Clientes.ImageKey = "cliente.png";
+            this.btn_Clientes.ImageList = this.imageList1;
+            this.btn_Clientes.Location = new System.Drawing.Point(155, 238);
+            this.btn_Clientes.Name = "btn_Clientes";
+            this.btn_Clientes.Size = new System.Drawing.Size(110, 100);
+            this.btn_Clientes.TabIndex = 4;
+            this.btn_Clientes.Text = "Clientes";
+            this.btn_Clientes.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
+            this.btn_Clientes.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
+            this.btn_Clientes.UseVisualStyleBackColor = true;
             // 
-            // button5
+            // btn_Reportes
             // 
-            this.button5.Font = new System.Drawing.Font("Gill Sans Ultra Bold", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button5.ImageKey = "empresa1.png";
-            this.button5.ImageList = this.imageList1;
-            this.button5.Location = new System.Drawing.Point(677, 167);
-            this.button5.Name = "button5";
-            this.button5.Size = new System.Drawing.Size(110, 100);
-            this.button5.TabIndex = 9;
-            this.button5.Text = "Empresa";
-            this.button5.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
-            this.button5.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
-            this.button5.UseVisualStyleBackColor = true;
+            this.btn_Reportes.Font = new System.Drawing.Font("Gill Sans Ultra Bold", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btn_Reportes.ImageKey = "reporte.png";
+            this.btn_Reportes.ImageList = this.imageList1;
+            this.btn_Reportes.Location = new System.Drawing.Point(680, 238);
+            this.btn_Reportes.Name = "btn_Reportes";
+            this.btn_Reportes.Size = new System.Drawing.Size(110, 100);
+            this.btn_Reportes.TabIndex = 7;
+            this.btn_Reportes.Text = "Reportes";
+            this.btn_Reportes.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
+            this.btn_Reportes.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
+            this.btn_Reportes.UseVisualStyleBackColor = true;
             // 
-            // button6
+            // btn_Ventas
             // 
-            this.button6.Font = new System.Drawing.Font("Gill Sans Ultra Bold", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button6.ImageKey = "empresa1.png";
-            this.button6.ImageList = this.imageList1;
-            this.button6.Location = new System.Drawing.Point(544, 167);
-            this.button6.Name = "button6";
-            this.button6.Size = new System.Drawing.Size(110, 100);
-            this.button6.TabIndex = 8;
-            this.button6.Text = "Empresa";
-            this.button6.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
-            this.button6.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
-            this.button6.UseVisualStyleBackColor = true;
+            this.btn_Ventas.Font = new System.Drawing.Font("Gill Sans Ultra Bold", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btn_Ventas.ImageKey = "punto-de-venta.png";
+            this.btn_Ventas.ImageList = this.imageList1;
+            this.btn_Ventas.Location = new System.Drawing.Point(501, 238);
+            this.btn_Ventas.Name = "btn_Ventas";
+            this.btn_Ventas.Size = new System.Drawing.Size(110, 100);
+            this.btn_Ventas.TabIndex = 6;
+            this.btn_Ventas.Text = "Ventas";
+            this.btn_Ventas.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
+            this.btn_Ventas.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
+            this.btn_Ventas.UseVisualStyleBackColor = true;
             // 
-            // button7
+            // btn_Compras
             // 
-            this.button7.Font = new System.Drawing.Font("Gill Sans Ultra Bold", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button7.ImageKey = "empresa1.png";
-            this.button7.ImageList = this.imageList1;
-            this.button7.Location = new System.Drawing.Point(408, 167);
-            this.button7.Name = "button7";
-            this.button7.Size = new System.Drawing.Size(110, 100);
-            this.button7.TabIndex = 7;
-            this.button7.Text = "Empresa";
-            this.button7.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
-            this.button7.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
-            this.button7.UseVisualStyleBackColor = true;
-            // 
-            // button8
-            // 
-            this.button8.Font = new System.Drawing.Font("Gill Sans Ultra Bold", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button8.ImageKey = "empresa1.png";
-            this.button8.ImageList = this.imageList1;
-            this.button8.Location = new System.Drawing.Point(275, 167);
-            this.button8.Name = "button8";
-            this.button8.Size = new System.Drawing.Size(110, 100);
-            this.button8.TabIndex = 6;
-            this.button8.Text = "Empresa";
-            this.button8.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
-            this.button8.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
-            this.button8.UseVisualStyleBackColor = true;
-            // 
-            // button9
-            // 
-            this.button9.Font = new System.Drawing.Font("Gill Sans Ultra Bold", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button9.ImageKey = "empresa1.png";
-            this.button9.ImageList = this.imageList1;
-            this.button9.Location = new System.Drawing.Point(140, 167);
-            this.button9.Name = "button9";
-            this.button9.Size = new System.Drawing.Size(110, 100);
-            this.button9.TabIndex = 5;
-            this.button9.Text = "Empresa";
-            this.button9.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
-            this.button9.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
-            this.button9.UseVisualStyleBackColor = true;
-            // 
-            // button10
-            // 
-            this.button10.Font = new System.Drawing.Font("Gill Sans Ultra Bold", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button10.ImageKey = "empresa1.png";
-            this.button10.ImageList = this.imageList1;
-            this.button10.Location = new System.Drawing.Point(677, 301);
-            this.button10.Name = "button10";
-            this.button10.Size = new System.Drawing.Size(110, 100);
-            this.button10.TabIndex = 14;
-            this.button10.Text = "Empresa";
-            this.button10.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
-            this.button10.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
-            this.button10.UseVisualStyleBackColor = true;
-            // 
-            // button11
-            // 
-            this.button11.Font = new System.Drawing.Font("Gill Sans Ultra Bold", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button11.ImageKey = "empresa1.png";
-            this.button11.ImageList = this.imageList1;
-            this.button11.Location = new System.Drawing.Point(544, 301);
-            this.button11.Name = "button11";
-            this.button11.Size = new System.Drawing.Size(110, 100);
-            this.button11.TabIndex = 13;
-            this.button11.Text = "Empresa";
-            this.button11.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
-            this.button11.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
-            this.button11.UseVisualStyleBackColor = true;
-            // 
-            // button12
-            // 
-            this.button12.Font = new System.Drawing.Font("Gill Sans Ultra Bold", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button12.ImageKey = "empresa1.png";
-            this.button12.ImageList = this.imageList1;
-            this.button12.Location = new System.Drawing.Point(408, 301);
-            this.button12.Name = "button12";
-            this.button12.Size = new System.Drawing.Size(110, 100);
-            this.button12.TabIndex = 12;
-            this.button12.Text = "Empresa";
-            this.button12.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
-            this.button12.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
-            this.button12.UseVisualStyleBackColor = true;
-            // 
-            // button13
-            // 
-            this.button13.Font = new System.Drawing.Font("Gill Sans Ultra Bold", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button13.ImageKey = "empresa1.png";
-            this.button13.ImageList = this.imageList1;
-            this.button13.Location = new System.Drawing.Point(275, 301);
-            this.button13.Name = "button13";
-            this.button13.Size = new System.Drawing.Size(110, 100);
-            this.button13.TabIndex = 11;
-            this.button13.Text = "Empresa";
-            this.button13.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
-            this.button13.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
-            this.button13.UseVisualStyleBackColor = true;
-            // 
-            // button14
-            // 
-            this.button14.Font = new System.Drawing.Font("Gill Sans Ultra Bold", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.button14.ImageKey = "empresa1.png";
-            this.button14.ImageList = this.imageList1;
-            this.button14.Location = new System.Drawing.Point(140, 301);
-            this.button14.Name = "button14";
-            this.button14.Size = new System.Drawing.Size(110, 100);
-            this.button14.TabIndex = 10;
-            this.button14.Text = "Empresa";
-            this.button14.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
-            this.button14.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
-            this.button14.UseVisualStyleBackColor = true;
+            this.btn_Compras.Font = new System.Drawing.Font("Gill Sans Ultra Bold", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btn_Compras.ImageKey = "carretilla.png";
+            this.btn_Compras.ImageList = this.imageList1;
+            this.btn_Compras.Location = new System.Drawing.Point(334, 238);
+            this.btn_Compras.Name = "btn_Compras";
+            this.btn_Compras.Size = new System.Drawing.Size(110, 100);
+            this.btn_Compras.TabIndex = 5;
+            this.btn_Compras.Text = "Compras";
+            this.btn_Compras.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
+            this.btn_Compras.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
+            this.btn_Compras.UseVisualStyleBackColor = true;
             // 
             // Frm_Principal
             // 
@@ -348,19 +243,12 @@
         private System.Windows.Forms.Panel Pnl_contenido;
         private System.Windows.Forms.Button btnEmpresa;
         private System.Windows.Forms.ImageList imageList1;
-        private System.Windows.Forms.Button button10;
-        private System.Windows.Forms.Button button11;
-        private System.Windows.Forms.Button button12;
-        private System.Windows.Forms.Button button13;
-        private System.Windows.Forms.Button button14;
-        private System.Windows.Forms.Button button5;
-        private System.Windows.Forms.Button button6;
-        private System.Windows.Forms.Button button7;
-        private System.Windows.Forms.Button button8;
-        private System.Windows.Forms.Button button9;
-        private System.Windows.Forms.Button button4;
-        private System.Windows.Forms.Button button3;
-        private System.Windows.Forms.Button button2;
-        private System.Windows.Forms.Button button1;
+        private System.Windows.Forms.Button btn_Reportes;
+        private System.Windows.Forms.Button btn_Ventas;
+        private System.Windows.Forms.Button btn_Compras;
+        private System.Windows.Forms.Button btn_Clientes;
+        private System.Windows.Forms.Button btn_Proveedores;
+        private System.Windows.Forms.Button btn_Familias;
+        private System.Windows.Forms.Button btn_Productos;
     }
 }
