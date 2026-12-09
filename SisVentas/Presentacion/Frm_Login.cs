@@ -4,6 +4,7 @@ using System.ComponentModel;
 using System.Data;
 using System.Drawing;
 using System.Linq;
+using System.Runtime.InteropServices;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
@@ -15,6 +16,33 @@ namespace SisVentas.Presentacion
         public Frm_Login()
         {
             InitializeComponent();
+            this.toolTip1.SetToolTip(this.btn_Iniciar, "Ingresar al sistema"); // Agregar un tooltip al botón btn_Iniciar
+
+            this.toolTip1.SetToolTip(this.btn_Salir, "Salir del sistema"); // Agregar un tooltip al botón btn_Salir
+
+            this.Text = string.Empty; // Eliminar el texto del formulario
+            
+            this.ControlBox = false;  // Eliminar los botones de minimizar, maximizar y cerrar
+            
+            this.MaximizedBounds=Screen.FromHandle(this.Handle).WorkingArea; // Establecer los límites máximos del formulario
+        }
+
+        #region "Estilo para el control de Título"
+
+        //Drag Form
+        [DllImport("user32.DLL", EntryPoint = "ReleaseCapture")]
+        private extern static void ReleaseCapture();
+
+        [DllImport("user32.DLL", EntryPoint = "SendMessage")]
+        private extern static void SendMessage(IntPtr hWnd, int msg, int wParam, int lParam);
+
+        #endregion
+
+        private void panelTitulo_MouseDown(object sender, MouseEventArgs e)
+        {
+            // Permite arrastrar el formulario al hacer clic en el panelTitulo
+            ReleaseCapture();
+            SendMessage(this.Handle, 0x112, 0xf012, 0);
         }
 
         private void label2_Click(object sender, EventArgs e)
@@ -26,5 +54,26 @@ namespace SisVentas.Presentacion
         {
 
         }
+
+        private void lbl_Titulo_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void pictureBox1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void panelImagen_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void Frm_Login_Load(object sender, EventArgs e)
+        {
+
+        }
+
     }
 }

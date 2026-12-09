@@ -28,40 +28,72 @@
         /// </summary>
         private void InitializeComponent()
         {
+            this.components = new System.ComponentModel.Container();
             this.panelImagen = new System.Windows.Forms.FlowLayoutPanel();
+            this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.panelTitulo = new System.Windows.Forms.Panel();
+            this.lbl_Titulo = new System.Windows.Forms.Label();
             this.labelLogin = new System.Windows.Forms.Label();
             this.txtlogin = new System.Windows.Forms.TextBox();
             this.txtPassword = new System.Windows.Forms.TextBox();
             this.labelPassword = new System.Windows.Forms.Label();
             this.btn_Iniciar = new System.Windows.Forms.Button();
             this.btn_Salir = new System.Windows.Forms.Button();
-            this.lbl_Titulo = new System.Windows.Forms.Label();
+            this.toolTip1 = new System.Windows.Forms.ToolTip(this.components);
+            this.panelImagen.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.panelTitulo.SuspendLayout();
             this.SuspendLayout();
             // 
             // panelImagen
             // 
+            this.panelImagen.Controls.Add(this.pictureBox1);
             this.panelImagen.Dock = System.Windows.Forms.DockStyle.Left;
             this.panelImagen.Location = new System.Drawing.Point(0, 0);
             this.panelImagen.Name = "panelImagen";
-            this.panelImagen.Size = new System.Drawing.Size(240, 348);
+            this.panelImagen.Size = new System.Drawing.Size(279, 391);
             this.panelImagen.TabIndex = 0;
+            this.panelImagen.Paint += new System.Windows.Forms.PaintEventHandler(this.panelImagen_Paint);
+            // 
+            // pictureBox1
+            // 
+            this.pictureBox1.Dock = System.Windows.Forms.DockStyle.Top;
+            this.pictureBox1.Image = global::SisVentas.Properties.Resources.Login_Sistema_ventas;
+            this.pictureBox1.Location = new System.Drawing.Point(3, 3);
+            this.pictureBox1.Name = "pictureBox1";
+            this.pictureBox1.Size = new System.Drawing.Size(276, 325);
+            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.pictureBox1.TabIndex = 0;
+            this.pictureBox1.TabStop = false;
             // 
             // panelTitulo
             // 
+            this.panelTitulo.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(16)))), ((int)(((byte)(100)))));
             this.panelTitulo.Controls.Add(this.lbl_Titulo);
             this.panelTitulo.Dock = System.Windows.Forms.DockStyle.Top;
-            this.panelTitulo.Location = new System.Drawing.Point(240, 0);
+            this.panelTitulo.Location = new System.Drawing.Point(279, 0);
             this.panelTitulo.Name = "panelTitulo";
-            this.panelTitulo.Size = new System.Drawing.Size(560, 65);
+            this.panelTitulo.Size = new System.Drawing.Size(394, 65);
             this.panelTitulo.TabIndex = 1;
+            this.panelTitulo.MouseDown += new System.Windows.Forms.MouseEventHandler(this.panelTitulo_MouseDown);
+            // 
+            // lbl_Titulo
+            // 
+            this.lbl_Titulo.AutoSize = true;
+            this.lbl_Titulo.Font = new System.Drawing.Font("Showcard Gothic", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_Titulo.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
+            this.lbl_Titulo.Location = new System.Drawing.Point(90, 18);
+            this.lbl_Titulo.Name = "lbl_Titulo";
+            this.lbl_Titulo.Size = new System.Drawing.Size(209, 27);
+            this.lbl_Titulo.TabIndex = 0;
+            this.lbl_Titulo.Text = "Sistema de Ventas";
+            this.lbl_Titulo.Click += new System.EventHandler(this.lbl_Titulo_Click);
             // 
             // labelLogin
             // 
             this.labelLogin.AutoSize = true;
             this.labelLogin.Font = new System.Drawing.Font("Gill Sans Ultra Bold", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelLogin.Location = new System.Drawing.Point(329, 101);
+            this.labelLogin.Location = new System.Drawing.Point(345, 126);
             this.labelLogin.Name = "labelLogin";
             this.labelLogin.Size = new System.Drawing.Size(71, 23);
             this.labelLogin.TabIndex = 2;
@@ -70,7 +102,7 @@
             // txtlogin
             // 
             this.txtlogin.Font = new System.Drawing.Font("Arial Rounded MT Bold", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtlogin.Location = new System.Drawing.Point(406, 99);
+            this.txtlogin.Location = new System.Drawing.Point(422, 124);
             this.txtlogin.MaxLength = 20;
             this.txtlogin.Name = "txtlogin";
             this.txtlogin.Size = new System.Drawing.Size(220, 25);
@@ -79,7 +111,7 @@
             // txtPassword
             // 
             this.txtPassword.Font = new System.Drawing.Font("Arial Rounded MT Bold", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtPassword.Location = new System.Drawing.Point(406, 149);
+            this.txtPassword.Location = new System.Drawing.Point(422, 180);
             this.txtPassword.MaxLength = 20;
             this.txtPassword.Name = "txtPassword";
             this.txtPassword.Size = new System.Drawing.Size(220, 25);
@@ -90,7 +122,7 @@
             // 
             this.labelPassword.AutoSize = true;
             this.labelPassword.Font = new System.Drawing.Font("Gill Sans Ultra Bold", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelPassword.Location = new System.Drawing.Point(287, 151);
+            this.labelPassword.Location = new System.Drawing.Point(303, 182);
             this.labelPassword.Name = "labelPassword";
             this.labelPassword.Size = new System.Drawing.Size(113, 23);
             this.labelPassword.TabIndex = 4;
@@ -99,39 +131,35 @@
             // 
             // btn_Iniciar
             // 
+            this.btn_Iniciar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(22)))), ((int)(((byte)(163)))), ((int)(((byte)(74)))));
+            this.btn_Iniciar.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btn_Iniciar.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn_Iniciar.Location = new System.Drawing.Point(291, 228);
+            this.btn_Iniciar.ForeColor = System.Drawing.SystemColors.ControlText;
+            this.btn_Iniciar.Location = new System.Drawing.Point(285, 260);
             this.btn_Iniciar.Name = "btn_Iniciar";
-            this.btn_Iniciar.Size = new System.Drawing.Size(175, 45);
+            this.btn_Iniciar.Size = new System.Drawing.Size(175, 60);
             this.btn_Iniciar.TabIndex = 6;
             this.btn_Iniciar.Text = "Iniciar";
-            this.btn_Iniciar.UseVisualStyleBackColor = true;
+            this.btn_Iniciar.UseVisualStyleBackColor = false;
             // 
             // btn_Salir
             // 
+            this.btn_Salir.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(232)))), ((int)(((byte)(240)))));
+            this.btn_Salir.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btn_Salir.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn_Salir.Location = new System.Drawing.Point(521, 228);
+            this.btn_Salir.Location = new System.Drawing.Point(486, 260);
             this.btn_Salir.Name = "btn_Salir";
-            this.btn_Salir.Size = new System.Drawing.Size(169, 45);
+            this.btn_Salir.Size = new System.Drawing.Size(169, 60);
             this.btn_Salir.TabIndex = 7;
             this.btn_Salir.Text = "Salir";
-            this.btn_Salir.UseVisualStyleBackColor = true;
-            // 
-            // lbl_Titulo
-            // 
-            this.lbl_Titulo.AutoSize = true;
-            this.lbl_Titulo.Font = new System.Drawing.Font("Showcard Gothic", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbl_Titulo.Location = new System.Drawing.Point(182, 27);
-            this.lbl_Titulo.Name = "lbl_Titulo";
-            this.lbl_Titulo.Size = new System.Drawing.Size(164, 20);
-            this.lbl_Titulo.TabIndex = 0;
-            this.lbl_Titulo.Text = "Sistema de Ventas";
+            this.btn_Salir.UseVisualStyleBackColor = false;
             // 
             // Frm_Login
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 348);
+            this.AutoSize = true;
+            this.ClientSize = new System.Drawing.Size(673, 391);
             this.Controls.Add(this.btn_Salir);
             this.Controls.Add(this.btn_Iniciar);
             this.Controls.Add(this.txtPassword);
@@ -141,7 +169,11 @@
             this.Controls.Add(this.panelTitulo);
             this.Controls.Add(this.panelImagen);
             this.Name = "Frm_Login";
-            this.Text = "Frm_Login";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.Text = "Formulario Login";
+            this.Load += new System.EventHandler(this.Frm_Login_Load);
+            this.panelImagen.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.panelTitulo.ResumeLayout(false);
             this.panelTitulo.PerformLayout();
             this.ResumeLayout(false);
@@ -160,5 +192,7 @@
         private System.Windows.Forms.Button btn_Iniciar;
         private System.Windows.Forms.Button btn_Salir;
         private System.Windows.Forms.Label lbl_Titulo;
+        private System.Windows.Forms.PictureBox pictureBox1;
+        private System.Windows.Forms.ToolTip toolTip1;
     }
 }
