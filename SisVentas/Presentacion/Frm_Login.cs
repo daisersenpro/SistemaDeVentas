@@ -1,4 +1,5 @@
-﻿using System;
+﻿using SisVentas.Datos;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -85,6 +86,23 @@ namespace SisVentas.Presentacion
         private void btn_Salir_Click(object sender, EventArgs e)
         {
             Application.Exit(); // Cierra la aplicación al hacer clic en el botón btn_Salir
+        }
+
+        private void btn_Iniciar_Click(object sender, EventArgs e)
+        {
+            DataTable TablaLogin = new DataTable();
+            D_Usuarios Datos = new D_Usuarios();
+            TablaLogin = Datos.Login_us(txtlogin.Text, txtPassword.Text);
+            if (TablaLogin.Rows.Count > 0)
+            {
+                // El inicio de sesión es válido
+                MessageBox.Show("Inicio de sesión exitoso");
+            }
+            else
+            {
+                // El inicio de sesión no es válido
+                MessageBox.Show("Usuario o contraseña incorrectos");
+            }
         }
     }
 }

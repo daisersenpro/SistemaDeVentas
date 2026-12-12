@@ -133,6 +133,7 @@
             this.btn_Iniciar.TabIndex = 12;
             this.btn_Iniciar.Text = "Iniciar";
             this.btn_Iniciar.UseVisualStyleBackColor = false;
+            this.btn_Iniciar.Click += new System.EventHandler(this.btn_Iniciar_Click);
             // 
             // txtPassword
             // 
@@ -140,6 +141,7 @@
             this.txtPassword.Location = new System.Drawing.Point(149, 121);
             this.txtPassword.MaxLength = 20;
             this.txtPassword.Name = "txtPassword";
+            this.txtPassword.PasswordChar = '*';
             this.txtPassword.Size = new System.Drawing.Size(220, 25);
             this.txtPassword.TabIndex = 11;
             // 
