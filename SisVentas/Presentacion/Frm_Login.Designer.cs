@@ -59,6 +59,7 @@
             // 
             // pictureBox1
             // 
+            this.pictureBox1.BackColor = System.Drawing.Color.AliceBlue;
             this.pictureBox1.Dock = System.Windows.Forms.DockStyle.Top;
             this.pictureBox1.Image = global::SisVentas.Properties.Resources.Login_Sistema_ventas;
             this.pictureBox1.Location = new System.Drawing.Point(3, 3);
