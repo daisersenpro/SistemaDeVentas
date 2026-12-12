@@ -75,5 +75,16 @@ namespace SisVentas.Presentacion
 
         }
 
+        private void lbl_Titulo_MouseDown(object sender, MouseEventArgs e)
+        {
+            // Permite arrastrar el formulario al hacer clic en el lbl_Titulo
+            ReleaseCapture();
+            SendMessage(this.Handle, 0x112, 0xf012, 0);
+        }
+
+        private void btn_Salir_Click(object sender, EventArgs e)
+        {
+            Application.Exit(); // Cierra la aplicación al hacer clic en el botón btn_Salir
+        }
     }
 }
