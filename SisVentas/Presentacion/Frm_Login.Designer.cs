@@ -59,7 +59,7 @@
             // 
             // pictureBox1
             // 
-            this.pictureBox1.BackColor = System.Drawing.Color.AliceBlue;
+            this.pictureBox1.BackColor = System.Drawing.Color.Transparent;
             this.pictureBox1.Dock = System.Windows.Forms.DockStyle.Top;
             this.pictureBox1.Image = global::SisVentas.Properties.Resources.Login_Sistema_ventas;
             this.pictureBox1.Location = new System.Drawing.Point(3, 3);
@@ -95,7 +95,7 @@
             // 
             // panelLogin
             // 
-            this.panelLogin.BackColor = System.Drawing.SystemColors.ControlLight;
+            this.panelLogin.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
             this.panelLogin.Controls.Add(this.btn_Salir);
             this.panelLogin.Controls.Add(this.btn_Iniciar);
             this.panelLogin.Controls.Add(this.txtPassword);
@@ -125,6 +125,7 @@
             // 
             this.btn_Iniciar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(22)))), ((int)(((byte)(163)))), ((int)(((byte)(74)))));
             this.btn_Iniciar.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btn_Iniciar.FlatAppearance.BorderSize = 0;
             this.btn_Iniciar.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btn_Iniciar.ForeColor = System.Drawing.SystemColors.ControlText;
             this.btn_Iniciar.Location = new System.Drawing.Point(18, 201);

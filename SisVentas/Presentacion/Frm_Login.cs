@@ -39,6 +39,20 @@ namespace SisVentas.Presentacion
 
         #endregion
 
+
+        #region "Mis Métodos"
+
+            private void Logout(object sender, EventArgs e)
+            {
+                // Código para cerrar sesión
+                this.txtlogin.Text = "";
+                this.txtPassword.Text = "";
+                this.txtlogin.Select();
+            }
+        
+        #endregion
+
+
         private void panelTitulo_MouseDown(object sender, MouseEventArgs e)
         {
             // Permite arrastrar el formulario al hacer clic en el panelTitulo
@@ -95,8 +109,12 @@ namespace SisVentas.Presentacion
             TablaLogin = Datos.Login_us(txtlogin.Text, txtPassword.Text);
             if (TablaLogin.Rows.Count > 0)
             {
-                // El inicio de sesión es válido
-                MessageBox.Show("Inicio de sesión exitoso");
+                // El inicio de sesión es válido, envia al formulario principal
+                Frm_Principal oFrm_Principal = new Frm_Principal();
+                oFrm_Principal.Show();
+                oFrm_Principal.FormClosed += Logout; // Suscribirse al evento FormClosed del formulario principal para cerrar sesión
+                this.Hide(); // Oculta el formulario de inicio de sesión
+
             }
             else
             {
