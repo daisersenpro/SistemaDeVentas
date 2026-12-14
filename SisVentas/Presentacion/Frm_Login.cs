@@ -111,6 +111,7 @@ namespace SisVentas.Presentacion
             {
                 // El inicio de sesión es válido, envia al formulario principal
                 Frm_Principal oFrm_Principal = new Frm_Principal();
+                o
                 oFrm_Principal.Show();
                 oFrm_Principal.FormClosed += Logout; // Suscribirse al evento FormClosed del formulario principal para cerrar sesión
                 this.Hide(); // Oculta el formulario de inicio de sesión
@@ -119,7 +120,10 @@ namespace SisVentas.Presentacion
             else
             {
                 // El inicio de sesión no es válido
-                MessageBox.Show("Usuario o contraseña incorrectos");
+                MessageBox.Show("Usuario o contraseña incorrectos",
+                                "Sistema de Ventas",
+                                MessageBoxButtons.OK,
+                                MessageBoxIcon.Exclamation);
             }
         }
     }

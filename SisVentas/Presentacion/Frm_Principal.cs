@@ -16,5 +16,15 @@ namespace SisVentas.Presentacion
         {
             InitializeComponent();
         }
+
+        #region "Mis Variables"
+
+        internal int nCodigo_us { get; set; }
+        internal string cLogin_us { get; set; }
+        internal string cNombre_us { get; set; }
+        internal string cDescripcion_ru { get; set; }
+        internal int nCodigo_ru { get; set; }
+
+        #endregion
     }
 }

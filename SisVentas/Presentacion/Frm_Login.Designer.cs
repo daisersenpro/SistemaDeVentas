@@ -30,7 +30,7 @@
         {
             this.components = new System.ComponentModel.Container();
             this.panelImagen = new System.Windows.Forms.FlowLayoutPanel();
-            this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.pictureBoxIconoVenta = new System.Windows.Forms.PictureBox();
             this.panelTitulo = new System.Windows.Forms.Panel();
             this.lbl_Titulo = new System.Windows.Forms.Label();
             this.toolTip1 = new System.Windows.Forms.ToolTip(this.components);
@@ -42,14 +42,14 @@
             this.txtlogin = new System.Windows.Forms.TextBox();
             this.labelLogin = new System.Windows.Forms.Label();
             this.panelImagen.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxIconoVenta)).BeginInit();
             this.panelTitulo.SuspendLayout();
             this.panelLogin.SuspendLayout();
             this.SuspendLayout();
             // 
             // panelImagen
             // 
-            this.panelImagen.Controls.Add(this.pictureBox1);
+            this.panelImagen.Controls.Add(this.pictureBoxIconoVenta);
             this.panelImagen.Dock = System.Windows.Forms.DockStyle.Left;
             this.panelImagen.Location = new System.Drawing.Point(0, 0);
             this.panelImagen.Name = "panelImagen";
@@ -57,21 +57,20 @@
             this.panelImagen.TabIndex = 0;
             this.panelImagen.Paint += new System.Windows.Forms.PaintEventHandler(this.panelImagen_Paint);
             // 
-            // pictureBox1
+            // pictureBoxIconoVenta
             // 
-            this.pictureBox1.BackColor = System.Drawing.Color.Transparent;
-            this.pictureBox1.Dock = System.Windows.Forms.DockStyle.Top;
-            this.pictureBox1.Image = global::SisVentas.Properties.Resources.Login_Sistema_ventas;
-            this.pictureBox1.Location = new System.Drawing.Point(3, 3);
-            this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(276, 388);
-            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
-            this.pictureBox1.TabIndex = 0;
-            this.pictureBox1.TabStop = false;
+            this.pictureBoxIconoVenta.BackColor = System.Drawing.Color.White;
+            this.pictureBoxIconoVenta.Image = global::SisVentas.Properties.Resources.Login_Sistema_ventas;
+            this.pictureBoxIconoVenta.Location = new System.Drawing.Point(3, 3);
+            this.pictureBoxIconoVenta.Name = "pictureBoxIconoVenta";
+            this.pictureBoxIconoVenta.Size = new System.Drawing.Size(276, 388);
+            this.pictureBoxIconoVenta.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.pictureBoxIconoVenta.TabIndex = 0;
+            this.pictureBoxIconoVenta.TabStop = false;
             // 
             // panelTitulo
             // 
-            this.panelTitulo.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(16)))), ((int)(((byte)(100)))));
+            this.panelTitulo.BackColor = System.Drawing.Color.Black;
             this.panelTitulo.Controls.Add(this.lbl_Titulo);
             this.panelTitulo.Dock = System.Windows.Forms.DockStyle.Top;
             this.panelTitulo.Location = new System.Drawing.Point(279, 0);
@@ -95,7 +94,7 @@
             // 
             // panelLogin
             // 
-            this.panelLogin.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
+            this.panelLogin.BackColor = System.Drawing.Color.WhiteSmoke;
             this.panelLogin.Controls.Add(this.btn_Salir);
             this.panelLogin.Controls.Add(this.btn_Iniciar);
             this.panelLogin.Controls.Add(this.txtPassword);
@@ -113,9 +112,9 @@
             this.btn_Salir.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(232)))), ((int)(((byte)(240)))));
             this.btn_Salir.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btn_Salir.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn_Salir.Location = new System.Drawing.Point(213, 201);
+            this.btn_Salir.Location = new System.Drawing.Point(214, 201);
             this.btn_Salir.Name = "btn_Salir";
-            this.btn_Salir.Size = new System.Drawing.Size(169, 60);
+            this.btn_Salir.Size = new System.Drawing.Size(155, 60);
             this.btn_Salir.TabIndex = 13;
             this.btn_Salir.Text = "Salir";
             this.btn_Salir.UseVisualStyleBackColor = false;
@@ -123,14 +122,14 @@
             // 
             // btn_Iniciar
             // 
-            this.btn_Iniciar.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(22)))), ((int)(((byte)(163)))), ((int)(((byte)(74)))));
+            this.btn_Iniciar.BackColor = System.Drawing.Color.Black;
             this.btn_Iniciar.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btn_Iniciar.FlatAppearance.BorderSize = 0;
             this.btn_Iniciar.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn_Iniciar.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.btn_Iniciar.Location = new System.Drawing.Point(18, 201);
+            this.btn_Iniciar.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
+            this.btn_Iniciar.Location = new System.Drawing.Point(34, 201);
             this.btn_Iniciar.Name = "btn_Iniciar";
-            this.btn_Iniciar.Size = new System.Drawing.Size(175, 60);
+            this.btn_Iniciar.Size = new System.Drawing.Size(159, 60);
             this.btn_Iniciar.TabIndex = 12;
             this.btn_Iniciar.Text = "Iniciar";
             this.btn_Iniciar.UseVisualStyleBackColor = false;
@@ -189,7 +188,7 @@
             this.Text = "Formulario Login";
             this.Load += new System.EventHandler(this.Frm_Login_Load);
             this.panelImagen.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxIconoVenta)).EndInit();
             this.panelTitulo.ResumeLayout(false);
             this.panelTitulo.PerformLayout();
             this.panelLogin.ResumeLayout(false);
@@ -203,7 +202,7 @@
         private System.Windows.Forms.FlowLayoutPanel panelImagen;
         private System.Windows.Forms.Panel panelTitulo;
         private System.Windows.Forms.Label lbl_Titulo;
-        private System.Windows.Forms.PictureBox pictureBox1;
+        private System.Windows.Forms.PictureBox pictureBoxIconoVenta;
         private System.Windows.Forms.ToolTip toolTip1;
         private System.Windows.Forms.Panel panelLogin;
         private System.Windows.Forms.Button btn_Salir;

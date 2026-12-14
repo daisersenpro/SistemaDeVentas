@@ -48,7 +48,7 @@
             // 
             // Pnl_opciones
             // 
-            this.Pnl_opciones.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(29)))), ((int)(((byte)(78)))), ((int)(((byte)(216)))));
+            this.Pnl_opciones.BackColor = System.Drawing.Color.Gainsboro;
             this.Pnl_opciones.Dock = System.Windows.Forms.DockStyle.Right;
             this.Pnl_opciones.Location = new System.Drawing.Point(1016, 0);
             this.Pnl_opciones.Name = "Pnl_opciones";
@@ -57,7 +57,7 @@
             // 
             // Pnl_titulo
             // 
-            this.Pnl_titulo.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(16)))), ((int)(((byte)(100)))));
+            this.Pnl_titulo.BackColor = System.Drawing.Color.Black;
             this.Pnl_titulo.Dock = System.Windows.Forms.DockStyle.Top;
             this.Pnl_titulo.Location = new System.Drawing.Point(0, 0);
             this.Pnl_titulo.Name = "Pnl_titulo";
