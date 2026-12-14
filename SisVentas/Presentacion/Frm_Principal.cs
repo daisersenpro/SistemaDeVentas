@@ -26,5 +26,15 @@ namespace SisVentas.Presentacion
         internal int nCodigo_ru { get; set; }
 
         #endregion
+
+        private void Frm_Principal_Load(object sender, EventArgs e)
+        {
+            lbl_login_us.Text = "Login : " + cLogin_us;
+        }
+
+        private void lbl_login_us_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

@@ -30,7 +30,6 @@
         {
             this.components = new System.ComponentModel.Container();
             this.panelImagen = new System.Windows.Forms.FlowLayoutPanel();
-            this.pictureBoxIconoVenta = new System.Windows.Forms.PictureBox();
             this.panelTitulo = new System.Windows.Forms.Panel();
             this.lbl_Titulo = new System.Windows.Forms.Label();
             this.toolTip1 = new System.Windows.Forms.ToolTip(this.components);
@@ -41,10 +40,11 @@
             this.labelPassword = new System.Windows.Forms.Label();
             this.txtlogin = new System.Windows.Forms.TextBox();
             this.labelLogin = new System.Windows.Forms.Label();
+            this.pictureBoxIconoVenta = new System.Windows.Forms.PictureBox();
             this.panelImagen.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxIconoVenta)).BeginInit();
             this.panelTitulo.SuspendLayout();
             this.panelLogin.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxIconoVenta)).BeginInit();
             this.SuspendLayout();
             // 
             // panelImagen
@@ -56,17 +56,6 @@
             this.panelImagen.Size = new System.Drawing.Size(279, 391);
             this.panelImagen.TabIndex = 0;
             this.panelImagen.Paint += new System.Windows.Forms.PaintEventHandler(this.panelImagen_Paint);
-            // 
-            // pictureBoxIconoVenta
-            // 
-            this.pictureBoxIconoVenta.BackColor = System.Drawing.Color.White;
-            this.pictureBoxIconoVenta.Image = global::SisVentas.Properties.Resources.Login_Sistema_ventas;
-            this.pictureBoxIconoVenta.Location = new System.Drawing.Point(3, 3);
-            this.pictureBoxIconoVenta.Name = "pictureBoxIconoVenta";
-            this.pictureBoxIconoVenta.Size = new System.Drawing.Size(276, 388);
-            this.pictureBoxIconoVenta.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
-            this.pictureBoxIconoVenta.TabIndex = 0;
-            this.pictureBoxIconoVenta.TabStop = false;
             // 
             // panelTitulo
             // 
@@ -174,6 +163,17 @@
             this.labelLogin.TabIndex = 8;
             this.labelLogin.Text = "Login:";
             // 
+            // pictureBoxIconoVenta
+            // 
+            this.pictureBoxIconoVenta.BackColor = System.Drawing.Color.White;
+            this.pictureBoxIconoVenta.Image = global::SisVentas.Properties.Resources.logo_siste_venta;
+            this.pictureBoxIconoVenta.Location = new System.Drawing.Point(3, 3);
+            this.pictureBoxIconoVenta.Name = "pictureBoxIconoVenta";
+            this.pictureBoxIconoVenta.Size = new System.Drawing.Size(276, 388);
+            this.pictureBoxIconoVenta.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.pictureBoxIconoVenta.TabIndex = 0;
+            this.pictureBoxIconoVenta.TabStop = false;
+            // 
             // Frm_Login
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -188,11 +188,11 @@
             this.Text = "Formulario Login";
             this.Load += new System.EventHandler(this.Frm_Login_Load);
             this.panelImagen.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxIconoVenta)).EndInit();
             this.panelTitulo.ResumeLayout(false);
             this.panelTitulo.PerformLayout();
             this.panelLogin.ResumeLayout(false);
             this.panelLogin.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBoxIconoVenta)).EndInit();
             this.ResumeLayout(false);
 
         }

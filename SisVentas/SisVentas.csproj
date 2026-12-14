@@ -101,5 +101,17 @@
   <ItemGroup>
     <None Include="Resources\Login Sistema ventas.png" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Login Sistema ventas1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Usuario.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Usuario1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logo siste venta.png" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

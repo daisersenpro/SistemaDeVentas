@@ -34,8 +34,10 @@
             this.Pnl_titulo = new System.Windows.Forms.Panel();
             this.Pnl_barraestado = new System.Windows.Forms.Panel();
             this.Pnl_contenido = new System.Windows.Forms.Panel();
-            this.btn_Reportes = new System.Windows.Forms.Button();
             this.imageList1 = new System.Windows.Forms.ImageList(this.components);
+            this.lbl_login_us = new System.Windows.Forms.Label();
+            this.lbl_Titulo_FrmPrincipal = new System.Windows.Forms.Label();
+            this.btn_Reportes = new System.Windows.Forms.Button();
             this.btn_Ventas = new System.Windows.Forms.Button();
             this.btn_Compras = new System.Windows.Forms.Button();
             this.btn_Clientes = new System.Windows.Forms.Button();
@@ -43,7 +45,13 @@
             this.btn_Familias = new System.Windows.Forms.Button();
             this.btn_Productos = new System.Windows.Forms.Button();
             this.btnEmpresa = new System.Windows.Forms.Button();
+            this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.pictureLogo = new System.Windows.Forms.PictureBox();
+            this.Pnl_titulo.SuspendLayout();
+            this.Pnl_barraestado.SuspendLayout();
             this.Pnl_contenido.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureLogo)).BeginInit();
             this.SuspendLayout();
             // 
             // Pnl_opciones
@@ -58,6 +66,8 @@
             // Pnl_titulo
             // 
             this.Pnl_titulo.BackColor = System.Drawing.Color.Black;
+            this.Pnl_titulo.Controls.Add(this.pictureLogo);
+            this.Pnl_titulo.Controls.Add(this.lbl_Titulo_FrmPrincipal);
             this.Pnl_titulo.Dock = System.Windows.Forms.DockStyle.Top;
             this.Pnl_titulo.Location = new System.Drawing.Point(0, 0);
             this.Pnl_titulo.Name = "Pnl_titulo";
@@ -67,6 +77,8 @@
             // Pnl_barraestado
             // 
             this.Pnl_barraestado.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(250)))), ((int)(((byte)(252)))));
+            this.Pnl_barraestado.Controls.Add(this.pictureBox1);
+            this.Pnl_barraestado.Controls.Add(this.lbl_login_us);
             this.Pnl_barraestado.Dock = System.Windows.Forms.DockStyle.Bottom;
             this.Pnl_barraestado.Location = new System.Drawing.Point(0, 579);
             this.Pnl_barraestado.Name = "Pnl_barraestado";
@@ -90,6 +102,41 @@
             this.Pnl_contenido.Size = new System.Drawing.Size(1016, 484);
             this.Pnl_contenido.TabIndex = 3;
             // 
+            // imageList1
+            // 
+            this.imageList1.ImageStream = ((System.Windows.Forms.ImageListStreamer)(resources.GetObject("imageList1.ImageStream")));
+            this.imageList1.TransparentColor = System.Drawing.Color.Transparent;
+            this.imageList1.Images.SetKeyName(0, "empresa1.png");
+            this.imageList1.Images.SetKeyName(1, "producto.png");
+            this.imageList1.Images.SetKeyName(2, "carpetas.png");
+            this.imageList1.Images.SetKeyName(3, "proveedor.png");
+            this.imageList1.Images.SetKeyName(4, "carretilla.png");
+            this.imageList1.Images.SetKeyName(5, "punto-de-venta.png");
+            this.imageList1.Images.SetKeyName(6, "cliente.png");
+            this.imageList1.Images.SetKeyName(7, "reporte.png");
+            // 
+            // lbl_login_us
+            // 
+            this.lbl_login_us.AutoSize = true;
+            this.lbl_login_us.Font = new System.Drawing.Font("Showcard Gothic", 10.75F);
+            this.lbl_login_us.Location = new System.Drawing.Point(72, 47);
+            this.lbl_login_us.Name = "lbl_login_us";
+            this.lbl_login_us.Size = new System.Drawing.Size(55, 18);
+            this.lbl_login_us.TabIndex = 0;
+            this.lbl_login_us.Text = "Login ";
+            this.lbl_login_us.Click += new System.EventHandler(this.lbl_login_us_Click);
+            // 
+            // lbl_Titulo_FrmPrincipal
+            // 
+            this.lbl_Titulo_FrmPrincipal.AutoSize = true;
+            this.lbl_Titulo_FrmPrincipal.Font = new System.Drawing.Font("Showcard Gothic", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_Titulo_FrmPrincipal.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
+            this.lbl_Titulo_FrmPrincipal.Location = new System.Drawing.Point(150, 34);
+            this.lbl_Titulo_FrmPrincipal.Name = "lbl_Titulo_FrmPrincipal";
+            this.lbl_Titulo_FrmPrincipal.Size = new System.Drawing.Size(209, 27);
+            this.lbl_Titulo_FrmPrincipal.TabIndex = 1;
+            this.lbl_Titulo_FrmPrincipal.Text = "Sistema de Ventas";
+            // 
             // btn_Reportes
             // 
             this.btn_Reportes.Font = new System.Drawing.Font("Gill Sans Ultra Bold", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
@@ -103,19 +150,6 @@
             this.btn_Reportes.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
             this.btn_Reportes.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
             this.btn_Reportes.UseVisualStyleBackColor = true;
-            // 
-            // imageList1
-            // 
-            this.imageList1.ImageStream = ((System.Windows.Forms.ImageListStreamer)(resources.GetObject("imageList1.ImageStream")));
-            this.imageList1.TransparentColor = System.Drawing.Color.Transparent;
-            this.imageList1.Images.SetKeyName(0, "empresa1.png");
-            this.imageList1.Images.SetKeyName(1, "producto.png");
-            this.imageList1.Images.SetKeyName(2, "carpetas.png");
-            this.imageList1.Images.SetKeyName(3, "proveedor.png");
-            this.imageList1.Images.SetKeyName(4, "carretilla.png");
-            this.imageList1.Images.SetKeyName(5, "punto-de-venta.png");
-            this.imageList1.Images.SetKeyName(6, "cliente.png");
-            this.imageList1.Images.SetKeyName(7, "reporte.png");
             // 
             // btn_Ventas
             // 
@@ -215,6 +249,26 @@
             this.btnEmpresa.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
             this.btnEmpresa.UseVisualStyleBackColor = true;
             // 
+            // pictureBox1
+            // 
+            this.pictureBox1.Image = global::SisVentas.Properties.Resources.Usuario1;
+            this.pictureBox1.Location = new System.Drawing.Point(12, 24);
+            this.pictureBox1.Name = "pictureBox1";
+            this.pictureBox1.Size = new System.Drawing.Size(54, 50);
+            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.pictureBox1.TabIndex = 1;
+            this.pictureBox1.TabStop = false;
+            // 
+            // pictureLogo
+            // 
+            this.pictureLogo.Image = global::SisVentas.Properties.Resources.logo_siste_venta;
+            this.pictureLogo.Location = new System.Drawing.Point(29, 0);
+            this.pictureLogo.Name = "pictureLogo";
+            this.pictureLogo.Size = new System.Drawing.Size(115, 95);
+            this.pictureLogo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.pictureLogo.TabIndex = 2;
+            this.pictureLogo.TabStop = false;
+            // 
             // Frm_Principal
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -230,7 +284,14 @@
             this.Name = "Frm_Principal";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Sistema de Ventas 1.0.0";
+            this.Load += new System.EventHandler(this.Frm_Principal_Load);
+            this.Pnl_titulo.ResumeLayout(false);
+            this.Pnl_titulo.PerformLayout();
+            this.Pnl_barraestado.ResumeLayout(false);
+            this.Pnl_barraestado.PerformLayout();
             this.Pnl_contenido.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureLogo)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -250,5 +311,9 @@
         private System.Windows.Forms.Button btn_Proveedores;
         private System.Windows.Forms.Button btn_Familias;
         private System.Windows.Forms.Button btn_Productos;
+        private System.Windows.Forms.Label lbl_login_us;
+        private System.Windows.Forms.PictureBox pictureLogo;
+        private System.Windows.Forms.Label lbl_Titulo_FrmPrincipal;
+        private System.Windows.Forms.PictureBox pictureBox1;
     }
 }
