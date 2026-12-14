@@ -111,7 +111,11 @@ namespace SisVentas.Presentacion
             {
                 // El inicio de sesión es válido, envia al formulario principal
                 Frm_Principal oFrm_Principal = new Frm_Principal();
-                o
+                oFrm_Principal.nCodigo_us=Convert.ToInt32(TablaLogin.Rows[0][0]);// Asignar el valor de nCodigo_us desde la tabla de inicio de sesión
+                oFrm_Principal.cLogin_us = Convert.ToString(TablaLogin.Rows[0][1]);// Asignar el valor de cLogin_us desde la tabla de inicio de sesión
+                oFrm_Principal.cNombre_us = Convert.ToString(TablaLogin.Rows[0][2]);// Asignar el valor de cNombre_us desde la tabla de inicio de sesión
+                oFrm_Principal.cDescripcion_ru = Convert.ToString(TablaLogin.Rows[0][3]);// Asignar el valor de cDescripcion_ru desde la tabla de inicio de sesión
+                oFrm_Principal.nCodigo_ru = Convert.ToInt32(TablaLogin.Rows[0][4]);
                 oFrm_Principal.Show();
                 oFrm_Principal.FormClosed += Logout; // Suscribirse al evento FormClosed del formulario principal para cerrar sesión
                 this.Hide(); // Oculta el formulario de inicio de sesión
