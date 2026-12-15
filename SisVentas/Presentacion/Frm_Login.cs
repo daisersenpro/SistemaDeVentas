@@ -45,10 +45,11 @@ namespace SisVentas.Presentacion
             private void Logout(object sender, EventArgs e)
             {
                 // Código para cerrar sesión
-                this.txtlogin.Text = "";
-                this.txtPassword.Text = "";
-                this.txtlogin.Select();
-            }
+            this.txtlogin.Text = ""; // Limpiar los campos de inicio de sesión
+            this.txtPassword.Text = ""; // Limpiar los campos de inicio de sesión
+            this.Show(); // Muestra el formulario de inicio de sesión nuevamente
+            this.txtlogin.Select();// Establece el foco en el campo de inicio de sesión
+        }
         
         #endregion
 
