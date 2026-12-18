@@ -92,6 +92,7 @@
             this.btn_Usuarios.TabIndex = 1;
             this.btn_Usuarios.Text = "Usuarios";
             this.btn_Usuarios.UseVisualStyleBackColor = true;
+            this.btn_Usuarios.Click += new System.EventHandler(this.btn_Usuarios_Click);
             // 
             // btn_Empresa
             // 

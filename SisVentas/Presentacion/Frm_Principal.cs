@@ -88,5 +88,11 @@ namespace SisVentas.Presentacion
                 this.Close(); // Cierra el formulario principal
             }
         }
+
+        private void btn_Usuarios_Click(object sender, EventArgs e)
+        {
+            Frm_Usuarios oFrm_us = new Frm_Usuarios();
+            oFrm_us.ShowDialog();
+        }
     }
 }
