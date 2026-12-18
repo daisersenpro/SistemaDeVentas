@@ -76,5 +76,17 @@ namespace SisVentas.Presentacion
             ReleaseCapture();
             SendMessage(this.Handle, 0x112, 0xf012, 0);
         }
+
+        private void btn_CerrarSesion_Click(object sender, EventArgs e)
+        {
+            DialogResult Opcion = MessageBox.Show("¿Desea cerrar la sesión?", "Cerrar Sesión",
+                                                    MessageBoxButtons.OKCancel,
+                                                    MessageBoxIcon.Question);
+            if(Opcion == DialogResult.OK)
+            {
+                // Código para cerrar la sesión
+                this.Close(); // Cierra el formulario principal
+            }
+        }
     }
 }

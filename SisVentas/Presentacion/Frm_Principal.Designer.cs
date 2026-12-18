@@ -31,6 +31,9 @@
             this.components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Frm_Principal));
             this.Pnl_opciones = new System.Windows.Forms.Panel();
+            this.btn_CerrarSesion = new System.Windows.Forms.Button();
+            this.btn_Usuarios = new System.Windows.Forms.Button();
+            this.btn_Empresa = new System.Windows.Forms.Button();
             this.Pnl_titulo = new System.Windows.Forms.Panel();
             this.pictureLogo = new System.Windows.Forms.PictureBox();
             this.lbl_Titulo_FrmPrincipal = new System.Windows.Forms.Label();
@@ -48,9 +51,6 @@
             this.btn_Proveedores = new System.Windows.Forms.Button();
             this.btn_Familias = new System.Windows.Forms.Button();
             this.btn_Productos = new System.Windows.Forms.Button();
-            this.btn_Empresa = new System.Windows.Forms.Button();
-            this.btn_Usuarios = new System.Windows.Forms.Button();
-            this.btn_CerrarSesion = new System.Windows.Forms.Button();
             this.Pnl_opciones.SuspendLayout();
             this.Pnl_titulo.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureLogo)).BeginInit();
@@ -71,6 +71,37 @@
             this.Pnl_opciones.Name = "Pnl_opciones";
             this.Pnl_opciones.Size = new System.Drawing.Size(200, 665);
             this.Pnl_opciones.TabIndex = 0;
+            // 
+            // btn_CerrarSesion
+            // 
+            this.btn_CerrarSesion.Font = new System.Drawing.Font("Gill Sans MT", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btn_CerrarSesion.Location = new System.Drawing.Point(6, 607);
+            this.btn_CerrarSesion.Name = "btn_CerrarSesion";
+            this.btn_CerrarSesion.Size = new System.Drawing.Size(182, 48);
+            this.btn_CerrarSesion.TabIndex = 2;
+            this.btn_CerrarSesion.Text = "Cerrar Sesión";
+            this.btn_CerrarSesion.UseVisualStyleBackColor = true;
+            this.btn_CerrarSesion.Click += new System.EventHandler(this.btn_CerrarSesion_Click);
+            // 
+            // btn_Usuarios
+            // 
+            this.btn_Usuarios.Font = new System.Drawing.Font("Gill Sans MT", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btn_Usuarios.Location = new System.Drawing.Point(6, 67);
+            this.btn_Usuarios.Name = "btn_Usuarios";
+            this.btn_Usuarios.Size = new System.Drawing.Size(182, 48);
+            this.btn_Usuarios.TabIndex = 1;
+            this.btn_Usuarios.Text = "Usuarios";
+            this.btn_Usuarios.UseVisualStyleBackColor = true;
+            // 
+            // btn_Empresa
+            // 
+            this.btn_Empresa.Font = new System.Drawing.Font("Gill Sans MT", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btn_Empresa.Location = new System.Drawing.Point(6, 13);
+            this.btn_Empresa.Name = "btn_Empresa";
+            this.btn_Empresa.Size = new System.Drawing.Size(182, 48);
+            this.btn_Empresa.TabIndex = 0;
+            this.btn_Empresa.Text = "Empresa";
+            this.btn_Empresa.UseVisualStyleBackColor = true;
             // 
             // Pnl_titulo
             // 
@@ -287,36 +318,6 @@
             this.btn_Productos.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
             this.btn_Productos.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
             this.btn_Productos.UseVisualStyleBackColor = true;
-            // 
-            // btn_Empresa
-            // 
-            this.btn_Empresa.Font = new System.Drawing.Font("Gill Sans MT", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn_Empresa.Location = new System.Drawing.Point(6, 13);
-            this.btn_Empresa.Name = "btn_Empresa";
-            this.btn_Empresa.Size = new System.Drawing.Size(182, 48);
-            this.btn_Empresa.TabIndex = 0;
-            this.btn_Empresa.Text = "Empresa";
-            this.btn_Empresa.UseVisualStyleBackColor = true;
-            // 
-            // btn_Usuarios
-            // 
-            this.btn_Usuarios.Font = new System.Drawing.Font("Gill Sans MT", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn_Usuarios.Location = new System.Drawing.Point(6, 67);
-            this.btn_Usuarios.Name = "btn_Usuarios";
-            this.btn_Usuarios.Size = new System.Drawing.Size(182, 48);
-            this.btn_Usuarios.TabIndex = 1;
-            this.btn_Usuarios.Text = "Usuarios";
-            this.btn_Usuarios.UseVisualStyleBackColor = true;
-            // 
-            // btn_CerrarSesion
-            // 
-            this.btn_CerrarSesion.Font = new System.Drawing.Font("Gill Sans MT", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn_CerrarSesion.Location = new System.Drawing.Point(6, 607);
-            this.btn_CerrarSesion.Name = "btn_CerrarSesion";
-            this.btn_CerrarSesion.Size = new System.Drawing.Size(182, 48);
-            this.btn_CerrarSesion.TabIndex = 2;
-            this.btn_CerrarSesion.Text = "Cerrar Sesión";
-            this.btn_CerrarSesion.UseVisualStyleBackColor = true;
             // 
             // Frm_Principal
             // 

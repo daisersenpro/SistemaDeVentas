@@ -27,7 +27,7 @@ namespace SisVentas
 
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new Presentacion.Frm_Principal());
+            Application.Run(new Presentacion.Frm_Login());
         }
     }
 }
