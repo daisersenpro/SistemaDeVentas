@@ -106,7 +106,7 @@
             // 
             // Pnl_titulo
             // 
-            this.Pnl_titulo.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
+            this.Pnl_titulo.BackColor = System.Drawing.Color.MidnightBlue;
             this.Pnl_titulo.Controls.Add(this.pictureLogo);
             this.Pnl_titulo.Controls.Add(this.lbl_Titulo_FrmPrincipal);
             this.Pnl_titulo.Dock = System.Windows.Forms.DockStyle.Top;
@@ -119,9 +119,9 @@
             // pictureLogo
             // 
             this.pictureLogo.Image = global::SisVentas.Properties.Resources.logo_siste_venta;
-            this.pictureLogo.Location = new System.Drawing.Point(46, -10);
+            this.pictureLogo.Location = new System.Drawing.Point(13, 2);
             this.pictureLogo.Name = "pictureLogo";
-            this.pictureLogo.Size = new System.Drawing.Size(98, 95);
+            this.pictureLogo.Size = new System.Drawing.Size(98, 76);
             this.pictureLogo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pictureLogo.TabIndex = 2;
             this.pictureLogo.TabStop = false;
@@ -132,7 +132,7 @@
             this.lbl_Titulo_FrmPrincipal.AutoSize = true;
             this.lbl_Titulo_FrmPrincipal.Font = new System.Drawing.Font("Gill Sans Ultra Bold", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lbl_Titulo_FrmPrincipal.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-            this.lbl_Titulo_FrmPrincipal.Location = new System.Drawing.Point(141, 25);
+            this.lbl_Titulo_FrmPrincipal.Location = new System.Drawing.Point(116, 25);
             this.lbl_Titulo_FrmPrincipal.Name = "lbl_Titulo_FrmPrincipal";
             this.lbl_Titulo_FrmPrincipal.Size = new System.Drawing.Size(252, 30);
             this.lbl_Titulo_FrmPrincipal.TabIndex = 1;
