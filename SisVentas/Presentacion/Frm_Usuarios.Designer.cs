@@ -28,9 +28,12 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle22 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle23 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle24 = new System.Windows.Forms.DataGridViewCellStyle();
             this.panelTareas = new System.Windows.Forms.Panel();
             this.btn_Retornar = new System.Windows.Forms.Button();
-            this.btn_Estado = new System.Windows.Forms.Button();
+            this.btn_EstadoUsuario = new System.Windows.Forms.Button();
             this.btn_ActulizarUsuario = new System.Windows.Forms.Button();
             this.btn_NuevoUsuario = new System.Windows.Forms.Button();
             this.panelTitulo = new System.Windows.Forms.Panel();
@@ -48,8 +51,8 @@
             this.label4 = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
             this.labelRolUsuario = new System.Windows.Forms.Label();
-            this.comboBoxRol = new System.Windows.Forms.ComboBox();
-            this.textBox1 = new System.Windows.Forms.TextBox();
+            this.comboBoxRolUsuario = new System.Windows.Forms.ComboBox();
+            this.textNombre_us = new System.Windows.Forms.TextBox();
             this.label2 = new System.Windows.Forms.Label();
             this.txtPassword = new System.Windows.Forms.TextBox();
             this.labelPassword = new System.Windows.Forms.Label();
@@ -64,15 +67,15 @@
             // 
             // panelTareas
             // 
-            this.panelTareas.BackColor = System.Drawing.Color.Gainsboro;
+            this.panelTareas.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(240)))), ((int)(((byte)(243)))), ((int)(((byte)(248)))));
             this.panelTareas.Controls.Add(this.btn_Retornar);
-            this.panelTareas.Controls.Add(this.btn_Estado);
+            this.panelTareas.Controls.Add(this.btn_EstadoUsuario);
             this.panelTareas.Controls.Add(this.btn_ActulizarUsuario);
             this.panelTareas.Controls.Add(this.btn_NuevoUsuario);
             this.panelTareas.Dock = System.Windows.Forms.DockStyle.Right;
-            this.panelTareas.Location = new System.Drawing.Point(818, 0);
+            this.panelTareas.Location = new System.Drawing.Point(818, 55);
             this.panelTareas.Name = "panelTareas";
-            this.panelTareas.Size = new System.Drawing.Size(194, 646);
+            this.panelTareas.Size = new System.Drawing.Size(194, 591);
             this.panelTareas.TabIndex = 0;
             // 
             // btn_Retornar
@@ -82,7 +85,7 @@
             this.btn_Retornar.FlatStyle = System.Windows.Forms.FlatStyle.System;
             this.btn_Retornar.Font = new System.Drawing.Font("Gill Sans MT", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btn_Retornar.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-            this.btn_Retornar.Location = new System.Drawing.Point(6, 593);
+            this.btn_Retornar.Location = new System.Drawing.Point(6, 538);
             this.btn_Retornar.Name = "btn_Retornar";
             this.btn_Retornar.Size = new System.Drawing.Size(182, 45);
             this.btn_Retornar.TabIndex = 3;
@@ -90,18 +93,18 @@
             this.btn_Retornar.UseVisualStyleBackColor = false;
             this.btn_Retornar.Click += new System.EventHandler(this.btn_Retornar_Click);
             // 
-            // btn_Estado
+            // btn_EstadoUsuario
             // 
-            this.btn_Estado.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.btn_Estado.FlatAppearance.BorderColor = System.Drawing.Color.Blue;
-            this.btn_Estado.FlatStyle = System.Windows.Forms.FlatStyle.System;
-            this.btn_Estado.Font = new System.Drawing.Font("Gill Sans MT", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn_Estado.Location = new System.Drawing.Point(6, 171);
-            this.btn_Estado.Name = "btn_Estado";
-            this.btn_Estado.Size = new System.Drawing.Size(182, 45);
-            this.btn_Estado.TabIndex = 2;
-            this.btn_Estado.Text = "Estado de Usuario";
-            this.btn_Estado.UseVisualStyleBackColor = true;
+            this.btn_EstadoUsuario.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btn_EstadoUsuario.FlatAppearance.BorderColor = System.Drawing.Color.Blue;
+            this.btn_EstadoUsuario.FlatStyle = System.Windows.Forms.FlatStyle.System;
+            this.btn_EstadoUsuario.Font = new System.Drawing.Font("Gill Sans MT", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btn_EstadoUsuario.Location = new System.Drawing.Point(9, 114);
+            this.btn_EstadoUsuario.Name = "btn_EstadoUsuario";
+            this.btn_EstadoUsuario.Size = new System.Drawing.Size(182, 45);
+            this.btn_EstadoUsuario.TabIndex = 2;
+            this.btn_EstadoUsuario.Text = "Estado de Usuario";
+            this.btn_EstadoUsuario.UseVisualStyleBackColor = true;
             // 
             // btn_ActulizarUsuario
             // 
@@ -109,7 +112,7 @@
             this.btn_ActulizarUsuario.FlatAppearance.BorderColor = System.Drawing.Color.Blue;
             this.btn_ActulizarUsuario.FlatStyle = System.Windows.Forms.FlatStyle.System;
             this.btn_ActulizarUsuario.Font = new System.Drawing.Font("Gill Sans MT", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn_ActulizarUsuario.Location = new System.Drawing.Point(6, 113);
+            this.btn_ActulizarUsuario.Location = new System.Drawing.Point(9, 63);
             this.btn_ActulizarUsuario.Name = "btn_ActulizarUsuario";
             this.btn_ActulizarUsuario.Size = new System.Drawing.Size(182, 45);
             this.btn_ActulizarUsuario.TabIndex = 1;
@@ -122,7 +125,7 @@
             this.btn_NuevoUsuario.FlatAppearance.BorderColor = System.Drawing.Color.Blue;
             this.btn_NuevoUsuario.FlatStyle = System.Windows.Forms.FlatStyle.System;
             this.btn_NuevoUsuario.Font = new System.Drawing.Font("Gill Sans MT", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn_NuevoUsuario.Location = new System.Drawing.Point(6, 59);
+            this.btn_NuevoUsuario.Location = new System.Drawing.Point(9, 12);
             this.btn_NuevoUsuario.Name = "btn_NuevoUsuario";
             this.btn_NuevoUsuario.Size = new System.Drawing.Size(182, 45);
             this.btn_NuevoUsuario.TabIndex = 0;
@@ -138,7 +141,7 @@
             this.panelTitulo.ForeColor = System.Drawing.Color.MediumBlue;
             this.panelTitulo.Location = new System.Drawing.Point(0, 0);
             this.panelTitulo.Name = "panelTitulo";
-            this.panelTitulo.Size = new System.Drawing.Size(818, 55);
+            this.panelTitulo.Size = new System.Drawing.Size(1012, 55);
             this.panelTitulo.TabIndex = 1;
             // 
             // pictureBox1
@@ -176,8 +179,8 @@
             this.panelTrabajo.Controls.Add(this.label4);
             this.panelTrabajo.Controls.Add(this.label3);
             this.panelTrabajo.Controls.Add(this.labelRolUsuario);
-            this.panelTrabajo.Controls.Add(this.comboBoxRol);
-            this.panelTrabajo.Controls.Add(this.textBox1);
+            this.panelTrabajo.Controls.Add(this.comboBoxRolUsuario);
+            this.panelTrabajo.Controls.Add(this.textNombre_us);
             this.panelTrabajo.Controls.Add(this.label2);
             this.panelTrabajo.Controls.Add(this.txtPassword);
             this.panelTrabajo.Controls.Add(this.labelPassword);
@@ -186,7 +189,7 @@
             this.panelTrabajo.Dock = System.Windows.Forms.DockStyle.Fill;
             this.panelTrabajo.Location = new System.Drawing.Point(0, 55);
             this.panelTrabajo.Name = "panelTrabajo";
-            this.panelTrabajo.Size = new System.Drawing.Size(818, 591);
+            this.panelTrabajo.Size = new System.Drawing.Size(1012, 591);
             this.panelTrabajo.TabIndex = 2;
             // 
             // btnBuscar
@@ -208,10 +211,34 @@
             this.dataGridViewListado.AllowUserToAddRows = false;
             this.dataGridViewListado.AllowUserToDeleteRows = false;
             this.dataGridViewListado.AllowUserToOrderColumns = true;
+            dataGridViewCellStyle22.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle22.BackColor = System.Drawing.SystemColors.Control;
+            dataGridViewCellStyle22.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle22.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle22.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle22.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle22.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dataGridViewListado.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle22;
             this.dataGridViewListado.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dataGridViewCellStyle23.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle23.BackColor = System.Drawing.SystemColors.Window;
+            dataGridViewCellStyle23.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle23.ForeColor = System.Drawing.SystemColors.ControlText;
+            dataGridViewCellStyle23.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle23.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle23.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dataGridViewListado.DefaultCellStyle = dataGridViewCellStyle23;
             this.dataGridViewListado.Location = new System.Drawing.Point(25, 339);
             this.dataGridViewListado.Name = "dataGridViewListado";
             this.dataGridViewListado.ReadOnly = true;
+            dataGridViewCellStyle24.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle24.BackColor = System.Drawing.SystemColors.Control;
+            dataGridViewCellStyle24.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle24.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle24.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle24.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle24.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dataGridViewListado.RowHeadersDefaultCellStyle = dataGridViewCellStyle24;
             this.dataGridViewListado.Size = new System.Drawing.Size(777, 249);
             this.dataGridViewListado.TabIndex = 18;
             // 
@@ -318,26 +345,26 @@
             this.labelRolUsuario.TabIndex = 7;
             this.labelRolUsuario.Text = "Rol de Usuario :";
             // 
-            // comboBoxRol
+            // comboBoxRolUsuario
             // 
-            this.comboBoxRol.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.comboBoxRol.Enabled = false;
-            this.comboBoxRol.Font = new System.Drawing.Font("Gill Sans MT", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.comboBoxRol.FormattingEnabled = true;
-            this.comboBoxRol.Location = new System.Drawing.Point(42, 170);
-            this.comboBoxRol.Name = "comboBoxRol";
-            this.comboBoxRol.Size = new System.Drawing.Size(457, 31);
-            this.comboBoxRol.TabIndex = 6;
+            this.comboBoxRolUsuario.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.comboBoxRolUsuario.Enabled = false;
+            this.comboBoxRolUsuario.Font = new System.Drawing.Font("Gill Sans MT", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.comboBoxRolUsuario.FormattingEnabled = true;
+            this.comboBoxRolUsuario.Location = new System.Drawing.Point(42, 170);
+            this.comboBoxRolUsuario.Name = "comboBoxRolUsuario";
+            this.comboBoxRolUsuario.Size = new System.Drawing.Size(457, 31);
+            this.comboBoxRolUsuario.TabIndex = 6;
             // 
-            // textBox1
+            // textNombre_us
             // 
-            this.textBox1.Enabled = false;
-            this.textBox1.Font = new System.Drawing.Font("Gill Sans MT", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.textBox1.Location = new System.Drawing.Point(42, 98);
-            this.textBox1.MaxLength = 20;
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(457, 26);
-            this.textBox1.TabIndex = 5;
+            this.textNombre_us.Enabled = false;
+            this.textNombre_us.Font = new System.Drawing.Font("Gill Sans MT", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.textNombre_us.Location = new System.Drawing.Point(42, 98);
+            this.textNombre_us.MaxLength = 20;
+            this.textNombre_us.Name = "textNombre_us";
+            this.textNombre_us.Size = new System.Drawing.Size(457, 26);
+            this.textNombre_us.TabIndex = 5;
             // 
             // label2
             // 
@@ -395,9 +422,9 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(1012, 646);
+            this.Controls.Add(this.panelTareas);
             this.Controls.Add(this.panelTrabajo);
             this.Controls.Add(this.panelTitulo);
-            this.Controls.Add(this.panelTareas);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             this.MaximizeBox = false;
             this.MinimizeBox = false;
@@ -422,16 +449,16 @@
         private System.Windows.Forms.Button btn_NuevoUsuario;
         private System.Windows.Forms.Button btn_ActulizarUsuario;
         private System.Windows.Forms.Button btn_Retornar;
-        private System.Windows.Forms.Button btn_Estado;
+        private System.Windows.Forms.Button btn_EstadoUsuario;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.PictureBox pictureBox1;
         private System.Windows.Forms.TextBox txtLogin;
         private System.Windows.Forms.Label labelLogin;
         private System.Windows.Forms.TextBox txtPassword;
         private System.Windows.Forms.Label labelPassword;
-        private System.Windows.Forms.TextBox textBox1;
+        private System.Windows.Forms.TextBox textNombre_us;
         private System.Windows.Forms.Label label2;
-        private System.Windows.Forms.ComboBox comboBoxRol;
+        private System.Windows.Forms.ComboBox comboBoxRolUsuario;
         private System.Windows.Forms.Label labelRolUsuario;
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.Label label6;

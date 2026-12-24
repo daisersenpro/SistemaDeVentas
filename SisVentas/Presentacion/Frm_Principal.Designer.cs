@@ -67,9 +67,9 @@
             this.Pnl_opciones.Controls.Add(this.btn_Usuarios);
             this.Pnl_opciones.Controls.Add(this.btn_Empresa);
             this.Pnl_opciones.Dock = System.Windows.Forms.DockStyle.Right;
-            this.Pnl_opciones.Location = new System.Drawing.Point(1016, 0);
+            this.Pnl_opciones.Location = new System.Drawing.Point(1016, 63);
             this.Pnl_opciones.Name = "Pnl_opciones";
-            this.Pnl_opciones.Size = new System.Drawing.Size(200, 665);
+            this.Pnl_opciones.Size = new System.Drawing.Size(200, 522);
             this.Pnl_opciones.TabIndex = 0;
             // 
             // btn_CerrarSesion
@@ -86,7 +86,7 @@
             // btn_Usuarios
             // 
             this.btn_Usuarios.Font = new System.Drawing.Font("Gill Sans MT", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn_Usuarios.Location = new System.Drawing.Point(6, 67);
+            this.btn_Usuarios.Location = new System.Drawing.Point(6, 60);
             this.btn_Usuarios.Name = "btn_Usuarios";
             this.btn_Usuarios.Size = new System.Drawing.Size(182, 48);
             this.btn_Usuarios.TabIndex = 1;
@@ -97,7 +97,7 @@
             // btn_Empresa
             // 
             this.btn_Empresa.Font = new System.Drawing.Font("Gill Sans MT", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn_Empresa.Location = new System.Drawing.Point(6, 13);
+            this.btn_Empresa.Location = new System.Drawing.Point(6, 6);
             this.btn_Empresa.Name = "btn_Empresa";
             this.btn_Empresa.Size = new System.Drawing.Size(182, 48);
             this.btn_Empresa.TabIndex = 0;
@@ -112,16 +112,16 @@
             this.Pnl_titulo.Dock = System.Windows.Forms.DockStyle.Top;
             this.Pnl_titulo.Location = new System.Drawing.Point(0, 0);
             this.Pnl_titulo.Name = "Pnl_titulo";
-            this.Pnl_titulo.Size = new System.Drawing.Size(1016, 79);
+            this.Pnl_titulo.Size = new System.Drawing.Size(1216, 63);
             this.Pnl_titulo.TabIndex = 1;
             this.Pnl_titulo.MouseDown += new System.Windows.Forms.MouseEventHandler(this.Pnl_titulo_MouseDown);
             // 
             // pictureLogo
             // 
             this.pictureLogo.Image = global::SisVentas.Properties.Resources.logo_siste_venta;
-            this.pictureLogo.Location = new System.Drawing.Point(13, 2);
+            this.pictureLogo.Location = new System.Drawing.Point(12, 7);
             this.pictureLogo.Name = "pictureLogo";
-            this.pictureLogo.Size = new System.Drawing.Size(98, 76);
+            this.pictureLogo.Size = new System.Drawing.Size(68, 53);
             this.pictureLogo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pictureLogo.TabIndex = 2;
             this.pictureLogo.TabStop = false;
@@ -132,7 +132,7 @@
             this.lbl_Titulo_FrmPrincipal.AutoSize = true;
             this.lbl_Titulo_FrmPrincipal.Font = new System.Drawing.Font("Gill Sans Ultra Bold", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lbl_Titulo_FrmPrincipal.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-            this.lbl_Titulo_FrmPrincipal.Location = new System.Drawing.Point(116, 25);
+            this.lbl_Titulo_FrmPrincipal.Location = new System.Drawing.Point(413, 20);
             this.lbl_Titulo_FrmPrincipal.Name = "lbl_Titulo_FrmPrincipal";
             this.lbl_Titulo_FrmPrincipal.Size = new System.Drawing.Size(252, 30);
             this.lbl_Titulo_FrmPrincipal.TabIndex = 1;
@@ -147,9 +147,9 @@
             this.Pnl_barraestado.Controls.Add(this.pictureBox1);
             this.Pnl_barraestado.Controls.Add(this.lbl_nombre_us);
             this.Pnl_barraestado.Dock = System.Windows.Forms.DockStyle.Bottom;
-            this.Pnl_barraestado.Location = new System.Drawing.Point(0, 579);
+            this.Pnl_barraestado.Location = new System.Drawing.Point(0, 585);
             this.Pnl_barraestado.Name = "Pnl_barraestado";
-            this.Pnl_barraestado.Size = new System.Drawing.Size(1016, 86);
+            this.Pnl_barraestado.Size = new System.Drawing.Size(1216, 80);
             this.Pnl_barraestado.TabIndex = 2;
             // 
             // pictureBox2
@@ -204,9 +204,9 @@
             this.Pnl_contenido.Controls.Add(this.btn_Familias);
             this.Pnl_contenido.Controls.Add(this.btn_Productos);
             this.Pnl_contenido.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.Pnl_contenido.Location = new System.Drawing.Point(0, 79);
+            this.Pnl_contenido.Location = new System.Drawing.Point(0, 63);
             this.Pnl_contenido.Name = "Pnl_contenido";
-            this.Pnl_contenido.Size = new System.Drawing.Size(1016, 500);
+            this.Pnl_contenido.Size = new System.Drawing.Size(1216, 522);
             this.Pnl_contenido.TabIndex = 3;
             // 
             // btn_Reportes
@@ -325,10 +325,10 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(1216, 665);
+            this.Controls.Add(this.Pnl_opciones);
             this.Controls.Add(this.Pnl_contenido);
             this.Controls.Add(this.Pnl_barraestado);
             this.Controls.Add(this.Pnl_titulo);
-            this.Controls.Add(this.Pnl_opciones);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             this.MaximizeBox = false;
             this.MinimizeBox = false;

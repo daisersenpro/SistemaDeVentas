@@ -59,11 +59,11 @@
             // 
             // pictureBoxIconoVenta
             // 
-            this.pictureBoxIconoVenta.BackColor = System.Drawing.Color.White;
+            this.pictureBoxIconoVenta.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(240)))), ((int)(((byte)(243)))), ((int)(((byte)(248)))));
             this.pictureBoxIconoVenta.Image = global::SisVentas.Properties.Resources.logo_siste_venta;
             this.pictureBoxIconoVenta.Location = new System.Drawing.Point(3, 3);
             this.pictureBoxIconoVenta.Name = "pictureBoxIconoVenta";
-            this.pictureBoxIconoVenta.Size = new System.Drawing.Size(276, 388);
+            this.pictureBoxIconoVenta.Size = new System.Drawing.Size(276, 391);
             this.pictureBoxIconoVenta.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pictureBoxIconoVenta.TabIndex = 0;
             this.pictureBoxIconoVenta.TabStop = false;
@@ -75,7 +75,7 @@
             this.panelTitulo.Dock = System.Windows.Forms.DockStyle.Top;
             this.panelTitulo.Location = new System.Drawing.Point(279, 0);
             this.panelTitulo.Name = "panelTitulo";
-            this.panelTitulo.Size = new System.Drawing.Size(394, 59);
+            this.panelTitulo.Size = new System.Drawing.Size(394, 55);
             this.panelTitulo.TabIndex = 1;
             this.panelTitulo.MouseDown += new System.Windows.Forms.MouseEventHandler(this.panelTitulo_MouseDown);
             // 
@@ -102,9 +102,9 @@
             this.panelLogin.Controls.Add(this.txtlogin);
             this.panelLogin.Controls.Add(this.labelLogin);
             this.panelLogin.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.panelLogin.Location = new System.Drawing.Point(279, 59);
+            this.panelLogin.Location = new System.Drawing.Point(279, 0);
             this.panelLogin.Name = "panelLogin";
-            this.panelLogin.Size = new System.Drawing.Size(394, 332);
+            this.panelLogin.Size = new System.Drawing.Size(394, 391);
             this.panelLogin.TabIndex = 2;
             // 
             // btn_Salir
@@ -112,9 +112,9 @@
             this.btn_Salir.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(232)))), ((int)(((byte)(240)))));
             this.btn_Salir.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btn_Salir.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn_Salir.Location = new System.Drawing.Point(214, 201);
+            this.btn_Salir.Location = new System.Drawing.Point(214, 259);
             this.btn_Salir.Name = "btn_Salir";
-            this.btn_Salir.Size = new System.Drawing.Size(155, 60);
+            this.btn_Salir.Size = new System.Drawing.Size(155, 47);
             this.btn_Salir.TabIndex = 13;
             this.btn_Salir.Text = "Salir";
             this.btn_Salir.UseVisualStyleBackColor = false;
@@ -127,9 +127,9 @@
             this.btn_Iniciar.FlatAppearance.BorderSize = 0;
             this.btn_Iniciar.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btn_Iniciar.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-            this.btn_Iniciar.Location = new System.Drawing.Point(34, 201);
+            this.btn_Iniciar.Location = new System.Drawing.Point(34, 259);
             this.btn_Iniciar.Name = "btn_Iniciar";
-            this.btn_Iniciar.Size = new System.Drawing.Size(159, 60);
+            this.btn_Iniciar.Size = new System.Drawing.Size(159, 47);
             this.btn_Iniciar.TabIndex = 12;
             this.btn_Iniciar.Text = "Iniciar";
             this.btn_Iniciar.UseVisualStyleBackColor = false;
@@ -138,7 +138,7 @@
             // txtPassword
             // 
             this.txtPassword.Font = new System.Drawing.Font("Arial Rounded MT Bold", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtPassword.Location = new System.Drawing.Point(149, 121);
+            this.txtPassword.Location = new System.Drawing.Point(149, 166);
             this.txtPassword.MaxLength = 20;
             this.txtPassword.Name = "txtPassword";
             this.txtPassword.PasswordChar = '*';
@@ -149,7 +149,7 @@
             // 
             this.labelPassword.AutoSize = true;
             this.labelPassword.Font = new System.Drawing.Font("Gill Sans Ultra Bold", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelPassword.Location = new System.Drawing.Point(30, 123);
+            this.labelPassword.Location = new System.Drawing.Point(30, 168);
             this.labelPassword.Name = "labelPassword";
             this.labelPassword.Size = new System.Drawing.Size(113, 23);
             this.labelPassword.TabIndex = 10;
@@ -158,7 +158,7 @@
             // txtlogin
             // 
             this.txtlogin.Font = new System.Drawing.Font("Arial Rounded MT Bold", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtlogin.Location = new System.Drawing.Point(149, 65);
+            this.txtlogin.Location = new System.Drawing.Point(149, 107);
             this.txtlogin.MaxLength = 20;
             this.txtlogin.Name = "txtlogin";
             this.txtlogin.Size = new System.Drawing.Size(220, 25);
@@ -168,7 +168,7 @@
             // 
             this.labelLogin.AutoSize = true;
             this.labelLogin.Font = new System.Drawing.Font("Gill Sans Ultra Bold", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelLogin.Location = new System.Drawing.Point(72, 67);
+            this.labelLogin.Location = new System.Drawing.Point(72, 109);
             this.labelLogin.Name = "labelLogin";
             this.labelLogin.Size = new System.Drawing.Size(71, 23);
             this.labelLogin.TabIndex = 8;
@@ -180,8 +180,8 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.AutoSize = true;
             this.ClientSize = new System.Drawing.Size(673, 391);
-            this.Controls.Add(this.panelLogin);
             this.Controls.Add(this.panelTitulo);
+            this.Controls.Add(this.panelLogin);
             this.Controls.Add(this.panelImagen);
             this.Name = "Frm_Login";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
