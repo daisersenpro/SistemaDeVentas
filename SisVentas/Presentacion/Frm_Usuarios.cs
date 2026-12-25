@@ -1,4 +1,5 @@
-﻿using System;
+﻿using SisVentas.Datos;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -60,6 +61,33 @@ namespace SisVentas.Presentacion
             btn_EstadoUsuario.Enabled = lEstado;
             btn_Retornar.Enabled = lEstado;
         }
+
+        private void Formato()
+        {
+            //Formato de las columnas del DataGridView
+            dataGridViewListado.Columns[0].Width = 100;
+            dataGridViewListado.Columns[0].HeaderText = "Código-Usuario";
+            dataGridViewListado.Columns[1].Width = 140;
+            dataGridViewListado.Columns[1].HeaderText = "Login-Usuario";
+            dataGridViewListado.Columns[2].Width = 180;
+            dataGridViewListado.Columns[2].HeaderText = "Nombre-Usuario";
+            dataGridViewListado.Columns[3].Width = 180;
+            dataGridViewListado.Columns[3].HeaderText = "Rol-Usuario";
+            dataGridViewListado.Columns[4].Width = 100;
+            dataGridViewListado.Columns[4].HeaderText = "Activo";
+            dataGridViewListado.Columns[5].Visible = false;
+
+        }
+
+        private void Listado_us(string cTexto)
+        {
+            // Método para listar los usuarios
+            D_Usuarios Datos = new D_Usuarios();
+            dataGridViewListado.DataSource = Datos.Listado_us(cTexto);
+            this.Formato();
+        }
+
+
         #endregion
 
         private void btn_Retornar_Click(object sender, EventArgs e)
@@ -84,6 +112,11 @@ namespace SisVentas.Presentacion
             this.Estado_texto(false);
             this.Estado_BotonesProcesos(false);
             this.Estado_BotonesPrincipales(true);
+        }
+
+        private void Frm_Usuarios_Load(object sender, EventArgs e)
+        {
+            this.Listado_us("%");
         }
     }
 }
