@@ -49,8 +49,8 @@ namespace SisVentas.Presentacion
         private void Estado_BotonesProcesos(bool lEstado)
         {
             
-            btnCancelar.Enabled = lEstado;
-            btnGuardar.Enabled = lEstado;
+            btnCancelar.Visible = lEstado;
+            btnGuardar.Visible = lEstado;
         }
 
         private void Estado_BotonesPrincipales(bool lEstado)
@@ -65,6 +65,25 @@ namespace SisVentas.Presentacion
         private void btn_Retornar_Click(object sender, EventArgs e)
         {
             this.Close();
+        }
+
+        private void btn_NuevoUsuario_Click(object sender, EventArgs e)
+        {
+            nEstadoGuardar = 1; // Nuevo registro
+            this.Limpiar_texto();
+            this.Estado_texto(true);
+            this.Estado_BotonesProcesos(true);
+            this.Estado_BotonesPrincipales(false);
+            this.txtLogin.Focus();
+        }
+
+        private void btnCancelar_Click(object sender, EventArgs e)
+        {
+            nEstadoGuardar = 0; // Cancelar registro
+            this.Limpiar_texto();
+            this.Estado_texto(false);
+            this.Estado_BotonesProcesos(false);
+            this.Estado_BotonesPrincipales(true);
         }
     }
 }
