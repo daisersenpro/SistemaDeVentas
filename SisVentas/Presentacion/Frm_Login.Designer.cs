@@ -63,7 +63,7 @@
             this.pictureBoxIconoVenta.Image = global::SisVentas.Properties.Resources.logo_siste_venta;
             this.pictureBoxIconoVenta.Location = new System.Drawing.Point(3, 3);
             this.pictureBoxIconoVenta.Name = "pictureBoxIconoVenta";
-            this.pictureBoxIconoVenta.Size = new System.Drawing.Size(276, 391);
+            this.pictureBoxIconoVenta.Size = new System.Drawing.Size(276, 388);
             this.pictureBoxIconoVenta.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pictureBoxIconoVenta.TabIndex = 0;
             this.pictureBoxIconoVenta.TabStop = false;
